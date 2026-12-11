@@ -11,7 +11,8 @@ Storage Account: penetrationstorage2026
 
 Container: testcontainer
 
-Blob URL: https://penetrationstorage2026.blob.core.windows.net/testcontainer/test.png
+Blobs URL: https://penetrationstorage2026.blob.core.windows.net/testcontainer/test.png
+https://penetrationstorage2026.blob.core.windows.net/testcontainer/test.txt
 
 Purpose
 
